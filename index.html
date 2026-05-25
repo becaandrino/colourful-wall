@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prototipo 1</title>
+  </head>
+
+  <body>
+    <canvas id="game"></canvas>
+    <noscript>Ative JavaScript para abrir o jogo.</noscript>
+
+    <script type="module">
+      if (window.location.protocol === "file:") {
+        document.body.innerHTML =
+          '<main style="font-family: Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 16px; line-height: 1.5;">' +
+          "<h1>Abra com servidor local</h1>" +
+          "<p>Este projeto usa modulos ES e precisa rodar por HTTP.</p>" +
+          "<p>No terminal do projeto execute: <code>npm run dev</code></p>" +
+          "</main>";
+      } else {
+        import("./main.js");
+      }
+    </script>
+  </body>
+</html>
